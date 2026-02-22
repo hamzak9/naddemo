@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+    <radialGradient id="disc" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </radialGradient>
+    <radialGradient id="hub" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- Outer disc ring -->
+  <circle cx="200" cy="200" r="155" fill="none" stroke="#64748b" stroke-width="32"/>
+  <!-- Disc surface -->
+  <circle cx="200" cy="200" r="139" fill="url(#disc)" opacity="0.4"/>
+  <!-- Vents / slots (radial lines) -->
+  <g stroke="#94a3b8" stroke-width="3" opacity="0.6">
+    <line x1="200" y1="61" x2="200" y2="90"/>
+    <line x1="200" y1="310" x2="200" y2="339"/>
+    <line x1="61" y1="200" x2="90" y2="200"/>
+    <line x1="310" y1="200" x2="339" y2="200"/>
+    <line x1="102" y1="102" x2="123" y2="123"/>
+    <line x1="277" y1="277" x2="298" y2="298"/>
+    <line x1="298" y1="102" x2="277" y2="123"/>
+    <line x1="123" y1="277" x2="102" y2="298"/>
+  </g>
+  <!-- Inner ring -->
+  <circle cx="200" cy="200" r="90" fill="none" stroke="#475569" stroke-width="20"/>
+  <!-- Hat/hub -->
+  <circle cx="200" cy="200" r="60" fill="url(#hub)"/>
+  <!-- Center bore -->
+  <circle cx="200" cy="200" r="20" fill="#0f172a"/>
+  <!-- Lug holes -->
+  <circle cx="200" cy="148" r="9" fill="#0f172a"/>
+  <circle cx="246" cy="174" r="9" fill="#0f172a"/>
+  <circle cx="228" cy="226" r="9" fill="#0f172a"/>
+  <circle cx="172" cy="226" r="9" fill="#0f172a"/>
+  <circle cx="154" cy="174" r="9" fill="#0f172a"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="40%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="boot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <!-- Main shaft (horizontal) -->
+  <rect x="20" y="185" width="360" height="30" rx="8" fill="url(#shaft)"/>
+  <!-- Left CV joint boot (accordion shape) -->
+  <ellipse cx="70" cy="200" rx="40" ry="55" fill="url(#boot)"/>
+  <ellipse cx="70" cy="200" rx="30" ry="42" fill="none" stroke="#64748b" stroke-width="3"/>
+  <ellipse cx="70" cy="200" rx="20" ry="30" fill="none" stroke="#64748b" stroke-width="3"/>
+  <ellipse cx="70" cy="200" rx="10" ry="18" fill="none" stroke="#475569" stroke-width="2"/>
+  <!-- Left outer joint housing -->
+  <rect x="20" y="168" width="32" height="64" rx="10" fill="#475569"/>
+  <circle cx="36" cy="200" r="24" fill="#334155"/>
+  <circle cx="36" cy="200" r="12" fill="#1e293b"/>
+  <!-- Boot clamp rings -->
+  <rect x="88" y="188" width="8" height="24" rx="2" fill="#64748b"/>
+  <rect x="42" y="188" width="8" height="24" rx="2" fill="#64748b"/>
+  <!-- Right CV joint boot -->
+  <ellipse cx="330" cy="200" rx="40" ry="55" fill="url(#boot)"/>
+  <ellipse cx="330" cy="200" rx="30" ry="42" fill="none" stroke="#64748b" stroke-width="3"/>
+  <ellipse cx="330" cy="200" rx="20" ry="30" fill="none" stroke="#64748b" stroke-width="3"/>
+  <ellipse cx="330" cy="200" rx="10" ry="18" fill="none" stroke="#475569" stroke-width="2"/>
+  <!-- Right outer joint housing -->
+  <rect x="348" y="168" width="32" height="64" rx="10" fill="#475569"/>
+  <circle cx="364" cy="200" r="24" fill="#334155"/>
+  <circle cx="364" cy="200" r="12" fill="#1e293b"/>
+  <!-- Right Boot clamp rings -->
+  <rect x="304" y="188" width="8" height="24" rx="2" fill="#64748b"/>
+  <rect x="350" y="188" width="8" height="24" rx="2" fill="#64748b"/>
+  <!-- Label -->
+  <rect x="145" y="290" width="110" height="36" rx="18" fill="#1e293b"/>
+  <text x="200" y="313" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" font-weight="bold" fill="#94a3b8">AXLE SHAFT</text>
+</svg>
